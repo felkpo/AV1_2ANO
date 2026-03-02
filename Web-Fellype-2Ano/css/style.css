@@ -1,0 +1,24 @@
+:root{
+  --bg:#f7f7fb;
+  --card:#ffffff;
+  --accent:#4caf50;
+  --muted:#666;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;background:var(--bg);margin:0;padding:2rem;display:flex;justify-content:center}
+.container{width:100%;max-width:640px;background:var(--card);padding:1.5rem;border-radius:10px;box-shadow:0 10px 30px rgba(10,10,20,0.06)}
+h1{text-align:center;margin:0 0 1rem}
+.task-form{display:flex;gap:.5rem;margin-bottom:.5rem}
+.task-form input{flex:1;padding:.6rem .75rem;font-size:1rem;border:1px solid #ddd;border-radius:6px}
+.task-form button{background:var(--accent);color:#fff;border:none;padding:.6rem .9rem;border-radius:6px;cursor:pointer}
+.feedback{color:#b00020;min-height:1.2rem;margin:0 0 .5rem}
+.pending-count{color:#333;margin:0 0 .5rem;font-weight:600}
+.task-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.5rem}
+.task-item{display:flex;align-items:center;justify-content:space-between;padding:.6rem .75rem;border-radius:6px;border:1px solid #eee}
+.task-text{flex:1;margin:0 1rem;color:#222}
+.task-actions{display:flex;gap:.5rem}
+.btn{border:1px solid transparent;padding:.35rem .6rem;border-radius:6px;background:#f1f1f1;cursor:pointer}
+.btn--danger{background:#ff6b6b;color:#fff}
+.task-completed .task-text{text-decoration:line-through;color:var(--muted)}
+
+@media (max-width:420px){body{padding:1rem}.container{padding:1rem}}
